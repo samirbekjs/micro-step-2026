@@ -22,9 +22,10 @@ Albatta buni men yozmaganman. Biroq yodlaganaman. Xullas keyingi kundalik sahifa
 
 <strong>Safiyam</strong>:
 > Bilmafm
+> 
 > Nma deywni
 
-Endi ko'rishguncha
+Endi ko'rishguncha 😁
 
 </details>
 
