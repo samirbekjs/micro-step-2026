@@ -18,7 +18,13 @@
 > Yaxshidir ming qulni qilgandan ozod
 >
 
-Albatta buni men yozmaganman. Biroq yodlaganaman. Xullas keyingi kundalik sahifalarimda ko'rishguncha.😉
+Albatta buni men yozmaganman. Biroq yodlaganaman. Xullas keyingi kundalik sahifalarimda ko'rishguncha.😉. Yo'q kelajakka maktub bor:
+
+<strong>Safiyam</strong>:
+> Bilmafm
+> Nma deywni
+
+Endi ko'rishguncha
 
 </details>
 
