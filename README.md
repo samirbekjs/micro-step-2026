@@ -7,9 +7,9 @@
 <details open>
 <summary>📅 <strong>16.09.2026</strong> · 🕙 10:26 PM · 📍 Uzbekistan, Karshi</summary>
 
-> Bugun kun juda ajoyib o'tti Gitni o'rgandim. Adashim bilan Coca Cola ichdik. Juda ajoyib vaqt o'tdi
+> Bugun kun juda ajoyib o'tti Gitni o'rgandim. Adashim bilan Coca Cola ichdik. Juda ajoyib vaqt o'tdi. Lekin uni judayam sog'indim. Hammaga sog'inmadim deyapman ammo sog'indim **Nilufarimni** sog'indim.
 
-- [ ] Ertaga 42.uz dan o'rganishni davom etaman.
+- [ ] Bu kundaligim sen uchun. Sen o'qishing uchun yozayapman ammo buni o'qiysanmi yo'q bilmayman rosti. Boshim qotgan.
 
 </details>
 
@@ -18,23 +18,23 @@
 
 > Bugun men ilk marotaba VR ko'z oynakni taqib ko'rdim. Shunchaki BOOM ekan. Juda yaxshi taassurot oldim bundan
 
-- [ ] Kundan xulosam shuki men ham kelajakda shunday VR ko'z oynak olmoqchiman va juda ajoyib
+- [ ] Kundan xulosam shuki men ham kelajakda shunday VR ko'z oynak olmoqchiman va juda ajoyib.
 
 </details>
 
 <details>
 <summary>📅 <strong>21.09.2026</strong> · 🕘 9:46 AM · 📍 Uzbekistan, Karshi</summary>
 
-> Git ni chuqur o'rganishni davom etmoqdaman va o'rganlarimni takrorlayapman. Hozir 3d o'qituvchi dars berayapti ammo STARTUP to'g'risida hammaga aqlli gaplar aytayapti. Umrida bir qator ham kod yozma[...]
+> Kech tushdi ishimni yakunladim biroq yana o'sha bekat yana o'sha o'ylar yana o'sha hayollar. Judayam sevgan ekanman judayam. Nilufar gulim sen men uchun qadrlisisan seni sevganman oxirigacha ham seni sevaman. Yaxshi dam ol.
 
 </details>
 
 <details>
 <summary>📅 <strong>21.09.2026</strong> · 🕘 20:56 · 📍 Uzbekistan, Karshi</summary>
 
-> Ancha kayfiyatim ko'tarildi bugun sababi eng yaqin insonim bilan gaplashdim. soat 20:55 men bugungi gaplarni tarixga muhrlayman dedim va bugunni muhrladim. Allohdan nima so'rashni bilsanggiz u hamma[...]
+> Ancha kayfiyatim ko'tarildi bugun sababi eng yaxshi loyiham grand yutdi. Biroq bir kam dunyoda menga sen kamsan Gulim sen yetishmayapsan.
 
-- [ ] Hech qachon bilmagan qilolmagan yoki qilib ko'rmagan ishing haqida aqllilik qilma. Chunki juda xunuk ko'rinar ekan chetdan
+- [ ] Bugun yana necha bor bilmadim. Hayrli tun tilayman senga Nilufarim
 
 </details>
 
